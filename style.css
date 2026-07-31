@@ -1,0 +1,840 @@
+/* =====================================
+   Fiiii Love Website - Main Styles
+   Pink Glassmorphism Theme
+===================================== */
+
+
+/* ---------- Global ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+
+body {
+
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    background:
+        radial-gradient(circle at top, #ffd6e7, #ff8fbd 40%, #ff5c9d);
+
+    color: white;
+
+}
+
+
+
+
+/* ---------- Screens ---------- */
+
+
+.screen {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+
+}
+
+
+.hidden {
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transform: scale(.92);
+
+}
+
+
+
+.active {
+
+    opacity: 1;
+
+    pointer-events: auto;
+
+    transform: scale(1);
+
+}
+
+
+
+
+/* ---------- Glass Cards ---------- */
+
+
+.glass-card {
+
+    width: min(90%, 550px);
+
+    padding: 35px 30px;
+
+    text-align: center;
+
+
+    background:
+
+    rgba(255,255,255,.18);
+
+
+    backdrop-filter:
+
+    blur(20px);
+
+
+    -webkit-backdrop-filter:
+
+    blur(20px);
+
+
+    border:
+
+    1px solid rgba(255,255,255,.35);
+
+
+    border-radius: 30px;
+
+
+    box-shadow:
+
+    0 20px 50px rgba(255,0,100,.25);
+
+
+    animation:
+
+    cardAppear 1s ease;
+
+}
+
+
+
+
+@keyframes cardAppear {
+
+    from {
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to {
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+
+/* ---------- Loading ---------- */
+
+
+.loading-card h1 {
+
+    font-size: 25px;
+
+}
+
+
+
+.heart-loader {
+
+    font-size:70px;
+
+    animation:
+
+    heartbeat 1s infinite;
+
+}
+
+
+
+
+@keyframes heartbeat {
+
+    50% {
+
+        transform:scale(1.2);
+
+    }
+
+}
+
+
+
+
+.loading-bar {
+
+    height:12px;
+
+    background:
+
+    rgba(255,255,255,.3);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-top:25px;
+
+}
+
+
+
+.loading-progress {
+
+    height:100%;
+
+    width:0%;
+
+    background:white;
+
+    animation:
+
+    loading 3s forwards;
+
+}
+
+
+
+
+@keyframes loading {
+
+    to {
+
+        width:100%;
+
+    }
+
+}
+
+
+
+
+
+
+/* ---------- Landing ---------- */
+
+
+.main-title {
+
+    font-size:clamp(35px,8vw,60px);
+
+    margin-bottom:15px;
+
+}
+
+
+.glass-card p {
+
+    font-size:20px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+/* ---------- Buttons ---------- */
+
+
+button {
+
+    border:none;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    padding:15px 30px;
+
+    border-radius:50px;
+
+    transition:.3s ease;
+
+}
+
+
+
+
+.primary-btn,
+.yes-btn,
+.love-btn {
+
+    background:white;
+
+    color:#ff4f91;
+
+    font-weight:bold;
+
+    box-shadow:
+
+    0 10px 30px rgba(255,255,255,.4);
+
+}
+
+
+
+.primary-btn:hover,
+.love-btn:hover {
+
+    transform:scale(1.1);
+
+}
+
+
+
+
+
+/* ---------- Questions ---------- */
+
+
+.question-card h2 {
+
+    font-size:clamp(22px,5vw,35px);
+
+    margin-bottom:40px;
+
+}
+
+
+
+
+.button-area {
+
+    position:relative;
+
+    height:100px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+}
+
+
+
+
+.no-btn {
+
+    background:#ff4b7d;
+
+    color:white;
+
+    position:absolute;
+
+}
+
+
+
+
+
+.question-count {
+
+    margin-top:20px;
+
+    opacity:.8;
+
+}
+
+
+
+
+
+
+
+/* ---------- Verification ---------- */
+
+
+.verification-card h1 {
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+.verify-item {
+
+    margin:20px 0;
+
+}
+
+
+
+.verify-bar {
+
+    height:12px;
+
+    background:rgba(255,255,255,.3);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-top:8px;
+
+}
+
+
+
+.verify-bar div {
+
+    height:100%;
+
+    width:0;
+
+    background:white;
+
+}
+
+
+
+
+
+.verification-card.show .verify-bar div {
+
+    animation:
+
+    verify 2s forwards;
+
+}
+
+
+
+
+@keyframes verify {
+
+    to {
+
+        width:100%;
+
+    }
+
+}
+
+
+
+
+
+
+
+#verificationResult {
+
+    margin-top:30px;
+
+}
+
+
+
+
+
+
+
+/* ---------- Letter ---------- */
+
+
+.letter-card {
+
+    max-height:80vh;
+
+    overflow:auto;
+
+}
+
+
+#typewriterText {
+
+    line-height:1.8;
+
+    font-size:20px;
+
+    white-space:pre-line;
+
+}
+
+
+
+
+
+
+
+/* ---------- Envelope ---------- */
+
+
+.envelope {
+
+    margin:40px auto;
+
+    width:150px;
+
+    height:100px;
+
+    position:relative;
+
+    cursor:pointer;
+
+    perspective:700px;
+
+}
+
+
+
+.envelope-body {
+
+    background:white;
+
+    color:#ff4f91;
+
+    height:100%;
+
+    border-radius:10px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:50px;
+
+}
+
+
+
+.envelope-flap {
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:#ffd0df;
+
+    clip-path:polygon(0 0,100% 0,50% 60%);
+
+    transform-origin:top;
+
+    transition:1s;
+
+}
+
+
+
+.envelope.open .envelope-flap {
+
+    transform:rotateX(180deg);
+
+}
+
+
+
+
+
+.secret-message {
+
+    display:none;
+
+    line-height:2;
+
+    font-size:22px;
+
+}
+
+
+
+.secret-message.show {
+
+    display:block;
+
+    animation:
+
+    fadeIn 1s;
+
+}
+
+
+
+
+
+
+
+/* ---------- Final ---------- */
+
+
+.final-card h1 {
+
+    font-size:clamp(28px,7vw,50px);
+
+}
+
+
+.final-buttons {
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin:30px 0;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+#finalMessage {
+
+    animation:
+
+    fadeIn 2s;
+
+}
+
+
+
+
+@keyframes fadeIn {
+
+    from {
+
+        opacity:0;
+
+    }
+
+    to {
+
+        opacity:1;
+
+    }
+
+}
+
+
+
+
+
+
+/* ---------- Floating Hearts ---------- */
+
+
+.background-effects {
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-1;
+
+}
+
+
+
+.heart {
+
+    position:absolute;
+
+    bottom:-50px;
+
+    animation:
+
+    floatUp linear infinite;
+
+}
+
+
+
+@keyframes floatUp {
+
+    from {
+
+        transform:
+
+        translateY(0)
+        rotate(0);
+
+        opacity:1;
+
+    }
+
+    to {
+
+        transform:
+
+        translateY(-120vh)
+        rotate(360deg);
+
+        opacity:0;
+
+    }
+
+}
+
+
+
+
+
+
+/* ---------- Confetti ---------- */
+
+
+.confetti {
+
+    position:fixed;
+
+    width:10px;
+
+    height:10px;
+
+    top:-20px;
+
+    animation:
+
+    confettiFall 3s linear forwards;
+
+}
+
+
+
+@keyframes confettiFall {
+
+    to {
+
+        transform:
+
+        translateY(110vh)
+        rotate(720deg);
+
+    }
+
+}
+
+
+
+
+
+
+/* ---------- Fireworks ---------- */
+
+
+.firework {
+
+    position:fixed;
+
+    width:8px;
+
+    height:8px;
+
+    border-radius:50%;
+
+    animation:
+
+    explode 1s forwards;
+
+}
+
+
+
+@keyframes explode {
+
+    from {
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+    to {
+
+        transform:
+
+        scale(15);
+
+        opacity:0;
+
+    }
+
+}
+
+
+
+
+
+
+
+/* ---------- Mobile ---------- */
+
+
+@media(max-width:600px){
+
+
+    .glass-card {
+
+        padding:25px 20px;
+
+        border-radius:25px;
+
+    }
+
+
+
+    button {
+
+        font-size:16px;
+
+        padding:13px 22px;
+
+    }
+
+
+
+    .question-card h2 {
+
+        margin-bottom:30px;
+
+    }
+
+
+    #typewriterText {
+
+        font-size:18px;
+
+    }
+
+
+}
